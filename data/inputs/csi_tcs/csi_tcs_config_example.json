@@ -1,0 +1,38 @@
+{
+  "storm_id": "Milton_2024",
+  "n_samples": 10000,
+  "seed": 123,
+  "nu_superintensity_cap": 1.2,
+  "allow_direct_dsst": false,
+  "events": [
+    {
+      "event": "lmi",
+      "event_type": "direct",
+      "ai_mod_ms": null,
+      "pi_mod_ms": null,
+      "nu": null,
+      "scenarios": [
+        {
+          "scenario": "nonlocal_damped_modern",
+          "scenario_type": "nonlocal_damped",
+          "dSST_mod_mean_C": null,
+          "dSST_mod_sigma_C": null,
+          "dSST_tropics_mean_C": null,
+          "dSST_tropics_sigma_C": 0.0,
+          "alpha_mean": -0.46,
+          "alpha_sigma": null,
+          "sens_mean_ms_per_C": null,
+          "sens_sigma_ms_per_C": null
+        }
+      ]
+    },
+    {
+      "event": "landfall_pre00Z",
+      "event_type": "decay_from_event",
+      "source_event": "lmi",
+      "timestamp_utc": "2024-10-10 00:00:00",
+      "decay_fraction_mean": null,
+      "decay_fraction_sigma": null
+    }
+  ]
+}

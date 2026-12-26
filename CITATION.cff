@@ -1,0 +1,103 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below (preferred-citation), this code (doi) and the Zenodo data deposit (references)."
+type: software
+title: "Code supporting \"Intercompared Methods Estimate that Climate Change Made Hurricane Milton (2024) More Intense\""
+abstract: >-
+  Codebase for an intercomparison of attribution methods estimating the human
+  contributions to a hurricane's intensity, using Hurricane Milton (2024) as a
+  case study. Each method estimates the change in maximum sustained wind per
+  1 °C of anthropogenic global warming, at Milton's lifetime maximum intensity
+  and at landfall.
+doi: 10.5281/zenodo.25427534
+authors: &authors
+  - given-names: Daniel M.
+    family-names: Gilford
+    orcid: "https://orcid.org/0000-0003-2422-0887"
+    alias: dgilford
+    email: dgilford@climatecentral.org
+    affiliation: Climate Central
+  - given-names: Ralf
+    family-names: Toumi
+    orcid: "https://orcid.org/0000-0002-5203-1883"
+    affiliation: Imperial College London
+  - given-names: Huanping
+    family-names: Huang
+    orcid: "https://orcid.org/0000-0002-6153-6357"
+    affiliation: Florida State University
+  - given-names: Stella
+    family-names: Bourdin
+    orcid: "https://orcid.org/0000-0003-2635-5654"
+    affiliation: University of Oxford; LMD/IPSL
+  - given-names: Nathan
+    family-names: Sparks
+    orcid: "https://orcid.org/0000-0003-2942-0845"
+    affiliation: Imperial College London
+  - given-names: Harish
+    family-names: Uppu
+    orcid: "https://orcid.org/0009-0009-7473-0253"
+    affiliation: Louisiana State University
+  - given-names: Mireia
+    family-names: Ginesta
+    orcid: "https://orcid.org/0000-0002-6916-9475"
+    affiliation: University of Oxford
+  - given-names: Davide
+    family-names: Faranda
+    orcid: "https://orcid.org/0000-0001-5001-5698"
+    affiliation: LSCE/IPSL, Université Paris-Saclay
+license: CC-BY-4.0
+keywords:
+  - tropical cyclones
+  - Hurricane Milton
+  - extreme event attribution
+  - climate change
+  - method intercomparison
+preferred-citation:
+  type: article
+  title: "Intercompared Methods Estimate that Climate Change Made Hurricane Milton (2024) More Intense"
+  authors:
+    - given-names: Daniel M.
+      family-names: Gilford
+      orcid: "https://orcid.org/0000-0003-2422-0887"
+      alias: dgilford
+      email: dgilford@climatecentral.org
+      affiliation: Climate Central
+    - given-names: Ralf
+      family-names: Toumi
+      orcid: "https://orcid.org/0000-0002-5203-1883"
+      affiliation: Imperial College London
+    - given-names: Huanping
+      family-names: Huang
+      orcid: "https://orcid.org/0000-0002-6153-6357"
+      affiliation: Florida State University
+    - given-names: Stella
+      family-names: Bourdin
+      orcid: "https://orcid.org/0000-0003-2635-5654"
+      affiliation: University of Oxford; LMD/IPSL
+    - given-names: Nathan
+      family-names: Sparks
+      orcid: "https://orcid.org/0000-0003-2942-0845"
+      affiliation: Imperial College London
+    - given-names: Harish
+      family-names: Uppu
+      orcid: "https://orcid.org/0009-0009-7473-0253"
+      affiliation: Louisiana State University
+    - given-names: Mireia
+      family-names: Ginesta
+      orcid: "https://orcid.org/0000-0002-6916-9475"
+      affiliation: University of Oxford
+    - given-names: Davide
+      family-names: Faranda
+      orcid: "https://orcid.org/0000-0001-5001-5698"
+      affiliation: LSCE/IPSL, Université Paris-Saclay
+  journal: "Environmental Research: Climate"
+  status: submitted
+references:
+  - type: data
+    title: "Data supporting \"Intercompared Methods Estimate that Climate Change Made Hurricane Milton (2024) More Intense\""
+    authors: *authors
+    publisher:
+      name: Zenodo
+    doi: 10.5281/zenodo.25245263
+    license: CC-BY-4.0
+# On release, add: repository-code (the public repository URL);
+# on publication, the paper's year, volume and DOI under preferred-citation, and drop its status.
